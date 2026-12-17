@@ -6,12 +6,13 @@ export const inaugurationAl: InaugurationMessages = {
     secondary: "Event",
   },
   title: {
-    highlight: "IMP Training",
-    rest: "qendra në Kosovë u inaugurua.",
+    before: "Hapja e",
+    highlight: "IMP Academy",
+    rest: "në Gjakovë",
   },
   video: {
     label: "Inaugurimi",
-    title: "Inaugurimi i qendrës IMP Training në Kosovë",
+    title: "Hapja e IMP Academy në Gjakovë",
   },
   meta: {
     date: { label: "Data", value: "2024" },
@@ -20,11 +21,11 @@ export const inaugurationAl: InaugurationMessages = {
   },
   sidebar: {
     intro:
-      "IMP Training, qendra më e re e trajnimit e fokusuar në zhvillimin e aftësive për industrinë e prodhimit, u inaugurua në Kosovë.",
+      "Në Gjakovë u hap IMP Academy, qendra e IMP-së për trajnime praktike në teknologjinë CNC.",
     partnership: {
       label: "Partneriteti",
       body:
-        "Përmes partneritetit me HTEC (Haas Technical Education Center), IMP Training ofron arsim CNC sipas standardeve të industrisë si pjesë e rrjetit global të edukimit teknik të Haas Automation.",
+        "Përmes bashkëpunimit me Haas HTEC, qendra u ofron pjesëmarrësve përvojë praktike në makina industriale.",
     },
   },
   sections: {
@@ -35,10 +36,10 @@ export const inaugurationAl: InaugurationMessages = {
       ],
     },
     economy: {
-      title: "Rëndësia për ekonominë",
+      title: "Aftësi për industrinë vendore",
       paragraphs: [
         "Sektori i prodhimit në Kosovë ka nevojë për një rrjedhë të qëndrueshme makineristësh dhe teknikësh të kualifikuar. Trajnimi i certifikuar zvogëlon varësinë nga mësimi informal dhe ngrit nivelin e aftësive në industri.",
-        "Diplomuarët fitojnë kredenciale të njohura brenda rrjetit HTEC dhe të vlerësuara nga punëdhënësit që kanë nevojë për operatorë, programues dhe specialistë cilësie sipas standardeve ndërkombëtare.",
+        "Pjesëmarrësit ushtrohen në detyra që hasin operatorët CNC gjatë punës së përditshme.",
       ],
     },
     programs: {
@@ -55,7 +56,7 @@ export const inaugurationAl: InaugurationMessages = {
     vision: {
       title: "Vizioni për të ardhmen",
       paragraph:
-        "IMP Training do të vazhdojë të zgjerojë kurrikulën, pajisjet dhe partneritetet që Kosova dhe rajoni të konkurrojnë me qasje moderne të prodhimit, certifikime ndërkombëtare dhe talentin që kërkon industria.",
+        "Akademia synon t’i zhvillojë programet në përputhje me nevojat e prodhuesve dhe përparimet në teknologjinë CNC.",
     },
   },
 };

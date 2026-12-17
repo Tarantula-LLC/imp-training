@@ -4,22 +4,22 @@ export const cncBasicsEn: CncBasicsMessages = {
   hero: {
     eyebrow: "Professional training",
     titleLine1: "CNC operation basics",
-    titleLine2: "First level",
+    titleLine2: "Level 1",
     price: "600€",
     paymentNote: "Total cost / payment in installments",
     cta: "Register now",
     imageAlt: "CNC machine components in a training workshop",
   },
   intro: {
-    title: "Career-changing knowledge.",
+    title: "Getting started with CNC machining",
     paragraphs: [
-      "This course combines theoretical foundations with intensive hands-on practice on industry-grade Haas CNC equipment. You learn safe operation, programming basics, and the workflows used in real manufacturing environments.",
-      "Designed for beginners and career changers, the program uses modern laboratories and structured modules so every participant builds confidence from the first week through certification-ready skills.",
+      "This course combines theory with hands-on exercises on Haas machines. You learn about controls, cutting tools and programming basics.",
+      "The course is designed for beginners and career changers.",
     ],
   },
   curriculum: {
     eyebrow: "Training curriculum",
-    title: "Modules that are treated",
+    title: "The four course modules",
     moduleLabel: "Module",
     modules: [
       {
@@ -49,9 +49,9 @@ export const cncBasicsEn: CncBasicsMessages = {
     ],
   },
   finalCta: {
-    title: "Ready to start?",
+    title: "Ready to apply?",
     lines: [
-      "The number of places is limited to ensure maximum attention for each student.",
+      "Choose your preferred course format on the application form.",
       "Secure your place today.",
     ],
     cta: "Register now",

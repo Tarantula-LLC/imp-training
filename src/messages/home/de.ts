@@ -3,27 +3,27 @@ import type { HomeMessages } from "./types";
 export const homeDe: HomeMessages = {
   hero: {
     line1: {
-      before: "Starte ",
-      highlight: "zu lernen ",
-      after: "und",
+      before: "",
+      highlight: "CNC-Maschinen",
+      after: "",
     },
     line2: {
-      before: "Gestalte deine ",
-      highlight: "Zukunft.",
+      before: "bedienen ",
+      highlight: "lernen",
     },
     cta: "Jetzt registrieren",
     imageAlt: "CNC-Maschinen in der IMP Training Werkstatt",
   },
   intro: {
-    eyebrow: "Was ist IMP Training?",
-    titleLine1: "Bildung",
-    titleLine2: "für die neue",
-    titleLine3: "generation.",
+    eyebrow: "Was ist die IMP Academy?",
+    titleLine1: "Praxis",
+    titleLine2: "an Industrie-",
+    titleLine3: "maschinen",
     partnerTagline:
-      "Der erste offizielle Partner im Kosovo und auf dem Balkan",
+      "CNC-Schulung in Gjakovë",
     paragraphs: [
-      "IMP Training wurde 2023 von IMP gegründet, um die Zahl qualifizierter Fachkräfte zu erhöhen und dem kritischen Bedarf in der Fertigungsindustrie zu begegnen.",
-      "Unsere Mission ist es, einen kooperativen Raum zu schaffen, in dem wir die besten Bildungsmethoden für CNC und andere Fertigungstechnologien entwickeln und verbreiten.",
+      "IMP gründete die Akademie 2023 in Gjakovë, um CNC-Fachkräfte für die Fertigung auszubilden.",
+      "In der Werkstatt setzen die Teilnehmenden das Gelernte an Haas-Maschinen in die Praxis um.",
     ],
   },
   academy: {
@@ -32,7 +32,7 @@ export const homeDe: HomeMessages = {
     title: "IMP Academy",
     cta: "Mehr erfahren",
     description:
-      "In diesem Video sehen Sie die Einweihung des neuesten Ausbildungszentrums im Kosovo. Bei der Veranstaltung waren der Bürgermeister von Gjakova, Ardian Gjini, und der US-Botschafter Jeffrey Hovenier anwesend.",
+      "Sehen Sie die Eröffnung unseres Schulungszentrums in Gjakovë.",
   },
   currentTraining: {
     eyebrow: "Aktuelle Ausbildung",
@@ -40,11 +40,11 @@ export const homeDe: HomeMessages = {
     titleLine2: "Grundlagen",
     level: "Stufe eins — Intensiv",
     description:
-      "Zertifiziertes Programm zu Grundlagen von Bedienung, Sicherheit und Wartung von Haas-CNC-Maschinen.",
+      "Lerne Arbeitssicherheit, Steuerung und Grundlagen der Wartung an Haas-CNC-Maschinen kennen.",
     stats: [
-      { key: "duration", label: "Dauer", value: "4 Wochen" },
+      { key: "duration", label: "Dauer", value: "Je nach Kursmodell" },
       { key: "age", label: "Alter", value: "18+" },
-      { key: "intensity", label: "Intensität", value: "Täglich" },
+      { key: "intensity", label: "Intensität", value: "Nach Gruppenplan" },
     ],
     cta: "Mehr erfahren",
     imageAlt: "Teilnehmer an einer Haas-CNC-Maschine in der IMP Training Werkstatt",
@@ -53,21 +53,21 @@ export const homeDe: HomeMessages = {
     items: [
       {
         key: "inauguration",
-        title: "IMP Training Center im Kosovo eingeweiht",
+        title: "Eröffnung der IMP Academy in Gjakovë",
         excerpt:
-          "Das neueste technologieorientierte Ausbildungszentrum Haas HTEC in der Region eröffnet in Gjakova und bringt CNC-Ausbildung nach Industriestandard nach Kosovo und auf den Balkan.",
+          "Im Zentrum sammeln Teilnehmende praktische Erfahrung an Haas-CNC-Maschinen.",
       },
       {
         key: "certified",
-        title: "Über zertifizierte Ausbildung",
+        title: "Was lernst du im Kurs?",
         excerpt:
-          "Wir wollen die Zahl qualifizierter Fachkräfte in der Fertigungsindustrie durch strukturierte, zertifizierte Programme steigern, die auf reale Produktionsanforderungen ausgerichtet sind.",
+          "Vom Zeichnungslesen bis zur Werkzeugauswahl bereitet dich der Kurs auf die Fertigung vor.",
       },
       {
         key: "htec",
         title: "Haas Technical Education Community",
         excerpt:
-          "HTEC ist ein globales Partnerschaftsprogramm von Haas Automation zur Förderung technischer Ausbildung mit moderner CNC-Technologie und bewährten Lehrplänen.",
+          "HTEC vernetzt Bildungseinrichtungen, die Haas-CNC-Technik für die praktische Ausbildung nutzen.",
       },
     ],
   },

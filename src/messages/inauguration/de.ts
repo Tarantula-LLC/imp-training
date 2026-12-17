@@ -6,12 +6,13 @@ export const inaugurationDe: InaugurationMessages = {
     secondary: "Event",
   },
   title: {
-    highlight: "IMP Training",
-    rest: "Zentrum im Kosovo wurde eingeweiht.",
+    before: "Eröffnung der",
+    highlight: "IMP Academy",
+    rest: "in Gjakovë",
   },
   video: {
     label: "Einweihung",
-    title: "Einweihung des IMP Training Zentrums im Kosovo",
+    title: "Eröffnung der IMP Academy in Gjakovë",
   },
   meta: {
     date: { label: "Datum", value: "2024" },
@@ -20,11 +21,11 @@ export const inaugurationDe: InaugurationMessages = {
   },
   sidebar: {
     intro:
-      "IMP Training, das neueste Ausbildungszentrum mit Fokus auf Fertigungskompetenzen, wurde im Kosovo eingeweiht.",
+      "In Gjakovë wurde die IMP Academy eröffnet, das Zentrum von IMP für praxisnahe CNC-Schulungen.",
     partnership: {
       label: "Partnerschaft",
       body:
-        "Durch die Partnerschaft mit HTEC (Haas Technical Education Center) bietet IMP Training CNC-Ausbildung nach Industriestandard im globalen technischen Bildungsnetzwerk von Haas Automation.",
+        "In Zusammenarbeit mit Haas HTEC ermöglicht das Zentrum praktische Erfahrungen an Industriemaschinen.",
     },
   },
   sections: {
@@ -35,10 +36,10 @@ export const inaugurationDe: InaugurationMessages = {
       ],
     },
     economy: {
-      title: "Bedeutung für die Wirtschaft",
+      title: "Fachkenntnisse für die regionale Industrie",
       paragraphs: [
         "Kosovos Fertigungssektor braucht einen stetigen Nachwuchs qualifizierter Maschinenbediener und Techniker. Zertifizierte Ausbildung reduziert informelles Lernen und hebt das Kompetenzniveau in der Branche.",
-        "Absolventen erhalten anerkannte Qualifikationen im HTEC-Netzwerk, geschätzt von Arbeitgebern, die Bediener, Programmierer und Qualitätsspezialisten nach internationalen Standards benötigen.",
+        "Die Teilnehmenden üben typische Aufgaben aus dem Alltag der CNC-Fertigung.",
       ],
     },
     programs: {
@@ -55,7 +56,7 @@ export const inaugurationDe: InaugurationMessages = {
     vision: {
       title: "Vision für die Zukunft",
       paragraph:
-        "IMP Training wird Lehrplan, Ausstattung und Partnerschaften weiter ausbauen, damit Kosovo und die Region mit modernen Fertigungsansätzen, internationalen Zertifizierungen und dem von der Industrie geforderten Talent mithalten können.",
+        "Die Akademie möchte ihre Kurse am Bedarf der Hersteller und an neuen Entwicklungen in der CNC-Technik ausrichten.",
     },
   },
 };

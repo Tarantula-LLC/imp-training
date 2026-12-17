@@ -3,11 +3,11 @@ import type { HtecMessages } from "./types";
 export const htecDe: HtecMessages = {
   hero: {
     eyebrow: "Globale Partnerschaft",
-    titleLine1: "Haas technical",
-    titleLine2: "education",
-    titleLine3: "community.",
+    titleLine1: "Haas Technical",
+    titleLine2: "Education",
+    titleLine3: "Community",
     description:
-      "IMP Training ist der erste Vertreter des HTEC-Programms auf dem Balkan – ein globales Netzwerk für fortgeschrittene technische Ausbildung.",
+      "Die IMP Academy in Gjakovë gehört zum Bildungsnetzwerk Haas HTEC.",
     imageAlt: "CNC-Werkstatt bei IMP Training",
   },
   intro: {
@@ -15,8 +15,8 @@ export const htecDe: HtecMessages = {
     eyebrow: "Partnerschaftsprogramm",
     title: "HTEC",
     paragraphs: [
-      "Die Haas Technical Education Community (HTEC) ist ein globales Partnerschaftsprogramm von Haas Automation zur Förderung technischer Ausbildung mit moderner CNC-Technologie.",
-      "HTEC verwandelt traditionelle CNC-Klassenzimmer in Hightech-Labore, in denen Studierende praktische Erfahrung an industriellen Maschinen sammeln.",
+      "Haas Automation gründete HTEC zur Unterstützung von Schulen und Zentren mit praxisnaher CNC-Ausbildung.",
+      "Das Netzwerk verbindet Lehrkräfte und Ausbildungszentren, die mit derselben Technik arbeiten.",
     ],
     card: {
       eyebrow: "Weltmarktführer",
@@ -66,7 +66,7 @@ export const htecDe: HtecMessages = {
     titleLine2: "Universitäten.",
     paragraphs: [
       "Durch die Partnerschaft der IMP Academy mit HTEC richten sich unsere Programme an Lehrplänen und Praktiken führender internationaler Technikinstitutionen aus.",
-      "Studierende profitieren von gemeinsamen Standards, anerkannten Qualifikationen und Ausbildung, die bei Arbeitgebern im Kosovo, in der Region und in globalen Fertigungsnetzwerken zählt.",
+      "In Gjakovë lernen die Teilnehmenden die Haas-Steuerung kennen und üben direkt an der Maschine.",
     ],
     cta: "Mehr erfahren",
   },

@@ -4,6 +4,7 @@ export type InaugurationMessages = {
     secondary: string;
   };
   title: {
+    before?: string;
     highlight: string;
     rest: string;
   };

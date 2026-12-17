@@ -26,6 +26,9 @@ export function InaugurationArticle({ content }: InaugurationArticleProps) {
         </nav>
 
         <h1 className="mt-6 font-display uppercase leading-[0.88] tracking-tight text-3xl min-[400px]:text-4xl sm:mt-8 sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
+          {content.title.before ? (
+            <span className="text-foreground">{content.title.before} </span>
+          ) : null}
           <span className="text-brand">{content.title.highlight}</span>{" "}
           <span className="text-foreground">{content.title.rest}</span>
         </h1>

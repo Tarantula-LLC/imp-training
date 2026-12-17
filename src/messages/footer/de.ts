@@ -3,7 +3,7 @@ import type { FooterMessages } from "./types";
 export const footerDe: FooterMessages = {
   homeAriaLabel: "IMP Training — Startseite",
   description:
-    "IMP mit Sitz im Kosovo ist ein privates Unternehmen, gegründet von Rronifer. Engagiert für hochwertige Fertigungsausbildung und Weiterbildung.",
+    "Die IMP Academy ist das berufliche Schulungszentrum von IMP in Gjakovë mit Schwerpunkt CNC-Bearbeitung.",
   navigateColumn: "Navigation",
   physicalOfficeColumn: "Bürostandort",
   workHoursColumn: "Arbeitszeiten",

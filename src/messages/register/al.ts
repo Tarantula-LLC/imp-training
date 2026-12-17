@@ -3,10 +3,10 @@ import type { RegisterMessages } from "./types";
 export const registerAl: RegisterMessages = {
   header: {
     eyebrow: "Aplikim online",
-    titleLine1: "Plotëso",
-    titleLine2: "të dhënat.",
+    titleLine1: "Apliko për",
+    titleLine2: "kursin CNC",
     intro:
-      "Hapi i parë drejt një karriere në teknologjinë CNC. Plotësoni formularin më poshtë ose na kontaktoni direkt.",
+      "Plotëso të dhënat dhe zgjidh orarin që të përshtatet. Për pyetje na shkruaj në info@imptraining.com.",
   },
   sidebar: {
     contact: {
@@ -18,7 +18,7 @@ export const registerAl: RegisterMessages = {
       label: "Detajet e kursit",
       price: "600€",
       title: "Bazat e operimit CNC",
-      paymentNote: "Pagesa mund të bëhet me këste.",
+      paymentNote: "Mund të paguash me këste. Na kontakto për afatet e pagesës.",
     },
     social: {
       label: "Na ndiqni",
@@ -33,12 +33,12 @@ export const registerAl: RegisterMessages = {
     email: { label: "Email", placeholder: "email@example.com" },
     phone: { label: "Numri i telefonit", placeholder: "+383 --- ---" },
     residence: { label: "Vendbanimi", placeholder: "Qyteti / Adresa" },
-    preferredDate: { label: "Data e preferuar", placeholder: "dd.mm.vvvv" },
+    preferredDate: { label: "Data e preferuar e fillimit", placeholder: "dd.mm.vvvv" },
     learningType: {
       label: "Lloji i mësimit",
       options: [
-        { value: "intensive", label: "Intensiv (6 javë)" },
-        { value: "regular", label: "Regular (12 javë)" },
+        { value: "intensive", label: "Program intensiv" },
+        { value: "regular", label: "Program i rregullt" },
       ],
     },
     message: {

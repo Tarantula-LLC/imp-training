@@ -3,10 +3,10 @@ import type { RegisterMessages } from "./types";
 export const registerDe: RegisterMessages = {
   header: {
     eyebrow: "Online-Bewerbung",
-    titleLine1: "Daten",
-    titleLine2: "ausfüllen.",
+    titleLine1: "Für den CNC-Kurs",
+    titleLine2: "anmelden",
     intro:
-      "Der erste Schritt zu einer Karriere in der CNC-Technologie. Füllen Sie das Formular aus oder kontaktieren Sie uns direkt.",
+      "Trage deine Daten ein und wähle den passenden Zeitplan. Fragen kannst du an info@imptraining.com senden.",
   },
   sidebar: {
     contact: {
@@ -17,8 +17,8 @@ export const registerDe: RegisterMessages = {
     course: {
       label: "Kursdetails",
       price: "600€",
-      title: "Grundlagen des CNC-Betriebs",
-      paymentNote: "Zahlung in Raten möglich.",
+      title: "Grundlagen der CNC-Bedienung",
+      paymentNote: "Ratenzahlung ist möglich. Die Zahlungstermine erfährst du bei uns.",
     },
     social: {
       label: "Folgen Sie uns",
@@ -33,12 +33,12 @@ export const registerDe: RegisterMessages = {
     email: { label: "E-Mail", placeholder: "email@example.com" },
     phone: { label: "Telefonnummer", placeholder: "+383 --- ---" },
     residence: { label: "Wohnort", placeholder: "Stadt / Adresse" },
-    preferredDate: { label: "Wunschdatum", placeholder: "TT.MM.JJJJ" },
+    preferredDate: { label: "Gewünschter Kursbeginn", placeholder: "TT.MM.JJJJ" },
     learningType: {
       label: "Lernform",
       options: [
-        { value: "intensive", label: "Intensiv (6 Wochen)" },
-        { value: "regular", label: "Regulär (12 Wochen)" },
+        { value: "intensive", label: "Intensivkurs" },
+        { value: "regular", label: "Regulärer Kurs" },
       ],
     },
     message: {

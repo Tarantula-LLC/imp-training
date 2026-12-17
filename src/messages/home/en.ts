@@ -3,27 +3,27 @@ import type { HomeMessages } from "./types";
 export const homeEn: HomeMessages = {
   hero: {
     line1: {
-      before: "Start ",
-      highlight: "Learning ",
-      after: "and",
+      before: "Learn to ",
+      highlight: "operate",
+      after: "",
     },
     line2: {
-      before: "Define your ",
-      highlight: "future.",
+      before: "CNC ",
+      highlight: "machines",
     },
     cta: "Register now",
     imageAlt: "CNC machinery in an IMP Training workshop",
   },
   intro: {
-    eyebrow: "What is IMP Training?",
-    titleLine1: "Education",
-    titleLine2: "of the new",
-    titleLine3: "generation.",
+    eyebrow: "What is IMP Academy?",
+    titleLine1: "Training",
+    titleLine2: "on industrial",
+    titleLine3: "machines",
     partnerTagline:
-      "The first official partner in Kosovo and the Balkans",
+      "CNC training in Gjakovë",
     paragraphs: [
-      "IMP Training was established by IMP in 2023, with the aim of increasing the number of qualified people available to meet a critical need in the manufacturing industry.",
-      "Our mission is to create a collaborative space in which we develop and distribute the best educational methods for education in CNC and other manufacturing technologies.",
+      "IMP founded the academy in Gjakovë in 2023 to train CNC operators for manufacturing.",
+      "In the academy workshop, trainees put theory into practice on Haas machines.",
     ],
   },
   academy: {
@@ -32,7 +32,7 @@ export const homeEn: HomeMessages = {
     title: "IMP Academy",
     cta: "See more",
     description:
-      "In this video you can see the inauguration of the newest training center in Kosovo. During the event, the Mayor of Gjakova, Ardian Gjini, and the American Ambassador, Jeffrey Hovenier, were present.",
+      "Watch the opening of our training centre in Gjakovë.",
   },
   currentTraining: {
     eyebrow: "Current Training",
@@ -40,11 +40,11 @@ export const homeEn: HomeMessages = {
     titleLine2: "Basics",
     level: "Level one — Intensive",
     description:
-      "Certified program covering the basics of operation, safety, and maintenance of Haas CNC machines.",
+      "Learn about workplace safety, machine controls and basic maintenance on Haas CNC machines.",
     stats: [
-      { key: "duration", label: "Duration", value: "4 weeks" },
+      { key: "duration", label: "Duration", value: "Varies by programme" },
       { key: "age", label: "Age", value: "18+" },
-      { key: "intensity", label: "Intensity", value: "Every day" },
+      { key: "intensity", label: "Intensity", value: "By group schedule" },
     ],
     cta: "See more",
     imageAlt: "Trainee at a Haas CNC machine in the IMP Training workshop",
@@ -53,21 +53,21 @@ export const homeEn: HomeMessages = {
     items: [
       {
         key: "inauguration",
-        title: "IMP Training center inaugurated in Kosovo",
+        title: "IMP Academy opens in Gjakovë",
         excerpt:
-          "The newest technology-focused training center Haas HTEC in the region opens its doors in Gjakova, bringing industry-standard CNC education to Kosovo and the Balkans.",
+          "The centre gives trainees hands-on experience with Haas CNC machines.",
       },
       {
         key: "certified",
-        title: "About certified training",
+        title: "What will you learn?",
         excerpt:
-          "We aim to increase the number of qualified people in the manufacturing industry through structured, certified programs aligned with real production needs.",
+          "From reading drawings to identifying cutting tools, the course prepares you for the shop floor.",
       },
       {
         key: "htec",
         title: "Haas Technical Education Community",
         excerpt:
-          "HTEC is a global partnership program founded by Haas Automation to support technical education with modern CNC technology and proven curricula.",
+          "HTEC connects technical education centres that use Haas CNC technology for practical training.",
       },
     ],
   },

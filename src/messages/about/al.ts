@@ -2,18 +2,18 @@ import type { AboutMessages } from "./types";
 
 export const aboutAl: AboutMessages = {
   hero: {
-    eyebrow: "Rreth kompanisë IMP",
-    titleLine1: "Teknologji",
-    titleLine2: "e avancuar",
-    titleLine3: "",
+    eyebrow: "Rreth IMP Academy",
+    titleLine1: "Nga teoria",
+    titleLine2: "te puna",
+    titleLine3: "në makinë",
     paragraphs: [
-      "IMP Training u themelua nga IMP në 2023, si pjesë e rrjetit global Haas HTEC.",
-      "Misioni ynë është të transformojmë industrinë e prodhimit në Kosovë dhe Ballkan përmes arsimit CNC të klasës botërore.",
+      "Në vitin 2023, IMP hapi qendrën e trajnimit në Gjakovë për t’i lidhur njohuritë teknike me punën e përditshme në prodhim.",
+      "Synimi ynë është që pjesëmarrësit të kuptojnë si kalon një pjesë nga vizatimi teknik në përpunim CNC.",
     ],
   },
   mission: {
     eyebrow: "Misioni & objektivat",
-    title: "Pse IMP Training?",
+    title: "Pse të zgjedhësh IMP Academy?",
     columns: [
       [
         {
@@ -61,7 +61,7 @@ export const aboutAl: AboutMessages = {
   },
   partner: {
     statement:
-      "Në Kosovë, Haas e ka licencuar IMP si aleat strategjik për të krijuar HTEC-in e parë në Kosovë dhe Ballkan.",
+      "Përmes lidhjes me rrjetin Haas HTEC, akademia e sjell trajnimin praktik CNC në Gjakovë.",
     logoAlt: "IMP Machinery Products",
   },
 };

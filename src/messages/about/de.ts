@@ -2,18 +2,18 @@ import type { AboutMessages } from "./types";
 
 export const aboutDe: AboutMessages = {
   hero: {
-    eyebrow: "Über das Unternehmen IMP",
-    titleLine1: "Fortgeschrittene",
-    titleLine2: "Technologie",
-    titleLine3: "Bildung",
+    eyebrow: "Über die IMP Academy",
+    titleLine1: "Von der Theorie",
+    titleLine2: "an die",
+    titleLine3: "Maschine",
     paragraphs: [
-      "IMP Training wurde 2023 von IMP als Teil des globalen Haas-HTEC-Netzwerks gegründet.",
-      "Unsere Mission ist es, die Fertigungsindustrie im Kosovo und auf dem Balkan durch CNC-Ausbildung auf Weltklasseniveau zu transformieren.",
+      "IMP eröffnete 2023 das Schulungszentrum in Gjakovë, um Fachwissen mit dem Fertigungsalltag zu verbinden.",
+      "Unser Ziel ist es, den Weg von der technischen Zeichnung zum CNC-gefertigten Werkstück zu vermitteln.",
     ],
   },
   mission: {
     eyebrow: "Mission & Ziele",
-    title: "Warum IMP Training?",
+    title: "Warum die IMP Academy?",
     columns: [
       [
         {
@@ -61,7 +61,7 @@ export const aboutDe: AboutMessages = {
   },
   partner: {
     statement:
-      "Im Kosovo hat Haas IMP als strategischen Partner lizenziert, um das erste HTEC im Kosovo und auf dem Balkan zu schaffen.",
+      "Im Netzwerk Haas HTEC bietet die Akademie praxisnahe CNC-Schulungen in Gjakovë an.",
     logoAlt: "IMP Machinery Products",
   },
 };

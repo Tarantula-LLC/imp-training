@@ -3,7 +3,7 @@ import type { FooterMessages } from "./types";
 export const footerAl: FooterMessages = {
   homeAriaLabel: "IMP Training — ballina",
   description:
-    "IMP, me bazë në Kosovë, është një kompani private e themeluar nga Rronifer. E përkushtuar ndaj trajnimit dhe arsimit me cilësi të lartë në prodhim.",
+    "IMP Academy është qendra e trajnimit profesional e IMP-së në Gjakovë, me fokus në përpunimin CNC.",
   navigateColumn: "Navigimi",
   physicalOfficeColumn: "Zyra fizike",
   workHoursColumn: "Orari i punës",

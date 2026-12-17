@@ -3,23 +3,23 @@ import type { CncBasicsMessages } from "./types";
 export const cncBasicsDe: CncBasicsMessages = {
   hero: {
     eyebrow: "Professionelle Ausbildung",
-    titleLine1: "CNC-Betriebsgrundlagen",
-    titleLine2: "Erstes Niveau",
+    titleLine1: "Grundlagen der CNC-Bedienung",
+    titleLine2: "Stufe 1",
     price: "600€",
     paymentNote: "Gesamtkosten / Ratenzahlung möglich",
     cta: "Jetzt anmelden",
     imageAlt: "CNC-Maschinenkomponenten in einer Schulungswerkstatt",
   },
   intro: {
-    title: "Wissen, das Karrieren verändert.",
+    title: "Einstieg in die CNC-Bearbeitung",
     paragraphs: [
-      "Dieser Kurs verbindet theoretische Grundlagen mit intensiver Praxis an industriellen Haas-CNC-Maschinen. Sie lernen sicheren Betrieb, Programmiergrundlagen und Abläufe aus der realen Fertigung.",
-      "Für Einsteiger und Quereinsteiger konzipiert, nutzt das Programm moderne Labore und strukturierte Module, damit jede Teilnehmerin und jeder Teilnehmer vom ersten Tag bis zu zertifizierungsreifen Fähigkeiten Vertrauen aufbaut.",
+      "Der Kurs verbindet Theorie mit Übungen an Haas-Maschinen. Du lernst die Steuerung, Schneidwerkzeuge und Grundlagen der Programmierung kennen.",
+      "Der Kurs richtet sich an Einsteiger und Menschen, die sich beruflich neu orientieren möchten.",
     ],
   },
   curriculum: {
     eyebrow: "Ausbildungsplan",
-    title: "Behandelte Module",
+    title: "Die vier Kursmodule",
     moduleLabel: "Modul",
     modules: [
       {
@@ -49,9 +49,9 @@ export const cncBasicsDe: CncBasicsMessages = {
     ],
   },
   finalCta: {
-    title: "Bereit zu starten?",
+    title: "Möchtest du dich anmelden?",
     lines: [
-      "Die Teilnehmerzahl ist begrenzt, um jedem Studierenden maximale Aufmerksamkeit zu gewährleisten.",
+      "Wähle im Anmeldeformular das passende Kursmodell.",
       "Sichern Sie sich noch heute Ihren Platz.",
     ],
     cta: "Jetzt anmelden",

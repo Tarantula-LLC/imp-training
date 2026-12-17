@@ -3,27 +3,27 @@ import type { HomeMessages } from "./types";
 export const homeAl: HomeMessages = {
   hero: {
     line1: {
-      before: "Fillo ",
-      highlight: "të mësosh ",
-      after: "dhe",
+      before: "Mëso ",
+      highlight: "të punosh",
+      after: "",
     },
     line2: {
-      before: "Përcakto ",
-      highlight: "të ardhmen.",
+      before: "me makina ",
+      highlight: "CNC",
     },
     cta: "Regjistrohu tani",
     imageAlt: "Makineri CNC në punëtori të IMP Training",
   },
   intro: {
-    eyebrow: "Çfarë është IMP Training?",
-    titleLine1: "Edukim",
-    titleLine2: "i brezit të",
-    titleLine3: "ri.",
+    eyebrow: "Çfarë është IMP Academy?",
+    titleLine1: "Trajnim",
+    titleLine2: "në makineri",
+    titleLine3: "industriale",
     partnerTagline:
-      "Partneri zyrtar i parë në Kosovë dhe Ballkan",
+      "Trajnim CNC në Gjakovë",
     paragraphs: [
-      "IMP Training u themelua nga IMP në 2023, me qëllim të rritjes së numrit të personave të kualifikuar për të përmbushur nevojën kritike në industrinë e prodhimit.",
-      "Misioni ynë është të krijojmë një hapësirë bashkëpunuese ku zhvillojmë dhe shpërndajmë metodat më të mira edukative për CNC dhe teknologjitë e tjera të prodhimit.",
+      "IMP e themeloi akademinë në vitin 2023 në Gjakovë për të përgatitur operatorë CNC për industrinë prodhuese.",
+      "Në punishten e akademisë, pjesëmarrësit lidhin teorinë me ushtrime praktike në makina Haas.",
     ],
   },
   academy: {
@@ -32,7 +32,7 @@ export const homeAl: HomeMessages = {
     title: "IMP Academy",
     cta: "Shiko më shumë",
     description:
-      "Në këtë video mund të shihni inaugurimin e qendrës më të re të trajnimit në Kosovë. Gjatë eventit ishin të pranishëm kryetari i Gjakovës, Ardian Gjini, dhe ambasadori amerikan, Jeffrey Hovenier.",
+      "Shiko hapjen e qendrës së trajnimit në Gjakovë.",
   },
   currentTraining: {
     eyebrow: "Trajnimi aktual",
@@ -40,11 +40,11 @@ export const homeAl: HomeMessages = {
     titleLine2: "CNC",
     level: "Niveli një — Intensiv",
     description:
-      "Program i certifikuar që mbulon bazat e operimit, sigurisë dhe mirëmbajtjes së makinave Haas CNC.",
+      "Njihu me sigurinë në punë, komandat dhe mirëmbajtjen bazë të makinave CNC Haas.",
     stats: [
-      { key: "duration", label: "Kohëzgjatja", value: "4 javë" },
+      { key: "duration", label: "Kohëzgjatja", value: "Sipas programit" },
       { key: "age", label: "Mosha", value: "18+" },
-      { key: "intensity", label: "Intensiteti", value: "Çdo ditë" },
+      { key: "intensity", label: "Intensiteti", value: "Sipas orarit të grupit" },
     ],
     cta: "Shiko më shumë",
     imageAlt: "Trajnuar në makinë Haas CNC në punëtori të IMP Training",
@@ -53,21 +53,21 @@ export const homeAl: HomeMessages = {
     items: [
       {
         key: "inauguration",
-        title: "Qendra IMP Training u inaugurua në Kosovë",
+        title: "Hapja e IMP Academy në Gjakovë",
         excerpt:
-          "Qendra më e re e trajnimit me fokus teknologjik Haas HTEC në rajon hap dyert në Gjakovë, duke sjellë arsim CNC sipas standardeve të industrisë në Kosovë dhe Ballkan.",
+          "Qendra u ofron pjesëmarrësve mundësinë të mësojnë në makina CNC Haas.",
       },
       {
         key: "certified",
-        title: "Rreth trajnimit të certifikuar",
+        title: "Çfarë mëson në kurs?",
         excerpt:
-          "Synojmë të rrisim numrin e personave të kualifikuar në industrinë e prodhimit përmes programeve të strukturuara dhe të certifikuara, të harmonizuara me nevojat reale të prodhimit.",
+          "Nga leximi i vizatimeve te njohja e mjeteve prerëse, kursi të përgatit për punën në prodhim.",
       },
       {
         key: "htec",
         title: "Haas Technical Education Community",
         excerpt:
-          "HTEC është një program partneriteti mbarëbotëror i themeluar nga Haas Automation për të mbështetur arsimin teknik me teknologji moderne CNC dhe kurrikula të provuara.",
+          "HTEC lidh qendrat e edukimit teknik që përdorin teknologjinë CNC Haas për mësim praktik.",
       },
     ],
   },

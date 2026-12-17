@@ -3,10 +3,10 @@ import type { RegisterMessages } from "./types";
 export const registerEn: RegisterMessages = {
   header: {
     eyebrow: "Online application",
-    titleLine1: "Fill in",
-    titleLine2: "the data.",
+    titleLine1: "Apply for",
+    titleLine2: "the CNC course",
     intro:
-      "Take the first step towards a career in CNC technology. Fill out the form below or contact us directly.",
+      "Enter your details and choose your preferred schedule. Email questions to info@imptraining.com.",
   },
   sidebar: {
     contact: {
@@ -17,8 +17,8 @@ export const registerEn: RegisterMessages = {
     course: {
       label: "Course details",
       price: "600€",
-      title: "Basics of CNC operation",
-      paymentNote: "Payment can be made in installments.",
+      title: "CNC operation basics",
+      paymentNote: "You can pay in instalments. Contact us for payment dates.",
     },
     social: {
       label: "Follow us",
@@ -33,12 +33,12 @@ export const registerEn: RegisterMessages = {
     email: { label: "Email", placeholder: "email@example.com" },
     phone: { label: "Phone number", placeholder: "+383 --- ---" },
     residence: { label: "Residence", placeholder: "City / Address" },
-    preferredDate: { label: "Preferred date", placeholder: "dd.mm.yyyy" },
+    preferredDate: { label: "Preferred start date", placeholder: "dd.mm.yyyy" },
     learningType: {
       label: "Type of learning",
       options: [
-        { value: "intensive", label: "Intensive (6 weeks)" },
-        { value: "regular", label: "Regular (12 weeks)" },
+        { value: "intensive", label: "Intensive course" },
+        { value: "regular", label: "Standard course" },
       ],
     },
     message: {

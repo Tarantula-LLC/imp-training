@@ -2,18 +2,18 @@ import type { AboutMessages } from "./types";
 
 export const aboutEn: AboutMessages = {
   hero: {
-    eyebrow: "About IMP company",
-    titleLine1: "Advanced",
-    titleLine2: "technology",
-    titleLine3: "education",
+    eyebrow: "About IMP Academy",
+    titleLine1: "From theory",
+    titleLine2: "to the",
+    titleLine3: "machine",
     paragraphs: [
-      "IMP Training was founded by IMP in 2023, as part of the global Haas HTEC network.",
-      "Our mission is to transform the manufacturing industry in Kosovo and the Balkans through world-class CNC education.",
+      "IMP opened its training centre in Gjakovë in 2023 to connect technical learning with everyday manufacturing tasks.",
+      "Our aim is for trainees to understand how a technical drawing becomes a machined part.",
     ],
   },
   mission: {
     eyebrow: "Mission & objectives",
-    title: "Why IMP Training?",
+    title: "Why choose IMP Academy?",
     columns: [
       [
         {
@@ -61,7 +61,7 @@ export const aboutEn: AboutMessages = {
   },
   partner: {
     statement:
-      "In Kosovo, Haas has licensed IMP as a strategic ally to create the first HTEC in Kosovo and the Balkans.",
+      "Through the Haas HTEC network, the academy brings practical CNC training to Gjakovë.",
     logoAlt: "IMP Machinery Products",
   },
 };

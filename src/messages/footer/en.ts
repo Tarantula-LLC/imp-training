@@ -3,7 +3,7 @@ import type { FooterMessages } from "./types";
 export const footerEn: FooterMessages = {
   homeAriaLabel: "IMP Training — home",
   description:
-    "IMP, based in Kosovo, is a private company founded by Rronifer. Committed to providing high-quality manufacturing training and education.",
+    "IMP Academy is IMP’s vocational training centre in Gjakovë, specialising in CNC machining.",
   navigateColumn: "Navigate",
   physicalOfficeColumn: "Physical office",
   workHoursColumn: "Work hours",

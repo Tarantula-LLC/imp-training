@@ -4,22 +4,22 @@ export const cncBasicsAl: CncBasicsMessages = {
   hero: {
     eyebrow: "Trajnim profesional",
     titleLine1: "Bazat e operimit CNC",
-    titleLine2: "Niveli i parë",
+    titleLine2: "Niveli 1",
     price: "600€",
     paymentNote: "Kostoja totale / pagesa me këste",
     cta: "Regjistrohu tani",
     imageAlt: "Komponentë makinerie CNC në punëtori trajnimi",
   },
   intro: {
-    title: "Njohuri që ndryshojnë karrierën.",
+    title: "Hapat e parë në përpunimin CNC",
     paragraphs: [
-      "Ky kurs kombinon bazat teorike me praktikë intensive në pajisje industriale Haas CNC. Mësoni operimin e sigurt, bazat e programimit dhe rrjedhat e përdorura në mjedise reale prodhimi.",
-      "I dizajnuar për fillestarë dhe ata që ndryshojnë karrierë, programi përdor laboratorë modernë dhe module të strukturuara që çdo pjesëmarrës të ndërtojë besim nga java e parë deri te aftësitë gati për certifikim.",
+      "Kursi ndërthur teorinë me ushtrime praktike në makinat Haas. Njihesh me komandat, mjetet prerëse dhe bazat e programimit.",
+      "Kursi u drejtohet fillestarëve dhe personave që duan të ndërrojnë profesion.",
     ],
   },
   curriculum: {
     eyebrow: "Kurrikula e trajnimit",
-    title: "Modulet që trajtohen",
+    title: "Katër modulet e kursit",
     moduleLabel: "Moduli",
     modules: [
       {
@@ -49,9 +49,9 @@ export const cncBasicsAl: CncBasicsMessages = {
     ],
   },
   finalCta: {
-    title: "Gati të fillosh?",
+    title: "Dëshiron të regjistrohesh?",
     lines: [
-      "Numri i vendeve është i kufizuar për të siguruar vëmendje maksimale për çdo student.",
+      "Zgjidh programin që të përshtatet në formularin e aplikimit.",
       "Rezervoni vendin tuaj sot.",
     ],
     cta: "Regjistrohu tani",
